@@ -6,7 +6,7 @@ import path from 'node:path'
 // Vite config — https://vitejs.dev/config/
 export default defineConfig({
   // غيّر هذا ليطابق اسم الريبو عندك على GitHub بالضبط (بدون تغيير الاسم = صفحة فاضية)
-  base: '/REPO-NAME-HERE/',
+  base: '/protofolio/',
   build: {
     sourcemap: false,
     minify: true,
